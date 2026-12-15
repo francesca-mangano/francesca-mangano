@@ -1,6 +1,6 @@
 # Hi, I'm Francesca! ₊˚⊹⋆˙౨ৎ˚⟡˖ ࣪
 
-Industrial Engineering student at the **University of Toronto** (PEY Co-op, AI minor),
+Industrial Engineering student at the **University of Toronto** also pursuing the AI Minor
 
 ⭐ Currently seeking a **PEY co-op (2027–28)** in analytics, revenue management, operations, or consulting.
 
